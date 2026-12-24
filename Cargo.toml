@@ -1,0 +1,24 @@
+[package]
+name = "duoshan"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+description = "多闪桌面版，使用 Rust 和 WebView2 构建的非官方抖音聊天窗口"
+license-file = "LICENSE"
+repository = "https://github.com/moli-bit/duoshan"
+publish = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tao = "=0.34.5"
+wry = { version = "=0.53.5", default-features = false, features = ["os-webview", "protocol"] }
+webview2-com = "=0.38.2"
+windows-core = "=0.61.2"
+url = "2"
+windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_UI_Shell", "Win32_Graphics_Dwm", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_System_Threading"] }
+qrcode = { version = "0.14", default-features = false }
+
+[profile.release]
+strip = true
+opt-level = "s"

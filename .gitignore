@@ -1,0 +1,16 @@
+/target/
+/.build/
+/dist/
+/release/
+/.env
+/.env.*
+*.pdb
+*.log
+*.exe
+*.dll
+*.zip
+__pycache__/
+/preferences.json
+/WebView2/
+/MiniPanel/
+/chat.css
