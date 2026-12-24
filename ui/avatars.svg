@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="av-ice" x2="0" y2="1">
+      <stop stop-color="#57bffe"/><stop offset=".75" stop-color="#c3f4ff"/><stop offset="1" stop-color="#8edbf9"/>
+    </linearGradient>
+    <linearGradient id="av-cobalt" x2=".36" y2="1">
+      <stop stop-color="#60ebff"/><stop offset=".53" stop-color="#108bf7"/><stop offset="1" stop-color="#214dc0"/>
+    </linearGradient>
+    <radialGradient id="av-white" cx=".45" cy=".32" r=".7">
+      <stop offset=".46" stop-color="white"/><stop offset="1" stop-color="#c1e8ff"/>
+    </radialGradient>
+    <linearGradient id="av-honey" x2=".3" y2="1">
+      <stop stop-color="#ffe28c"/><stop offset=".58" stop-color="#fff3bf"/><stop offset="1" stop-color="#ffbf5e"/>
+    </linearGradient>
+    <radialGradient id="av-tangerine" cx=".44" cy=".15" r=".86">
+      <stop stop-color="#ffc54a"/><stop offset=".6" stop-color="#ff8b21"/><stop offset="1" stop-color="#eb510e"/>
+    </radialGradient>
+    <linearGradient id="av-summer" x2="0" y2="1">
+      <stop stop-color="#1772df"/><stop offset=".42" stop-color="#24bcfa"/><stop offset="1" stop-color="#c3fdff"/>
+    </linearGradient>
+    <linearGradient id="av-mint" x2="0" y2="1">
+      <stop stop-color="#69deb8"/><stop offset=".72" stop-color="#e4ffbf"/><stop offset="1" stop-color="#98df78"/>
+    </linearGradient>
+    <radialGradient id="av-lime" cx=".4" cy=".22" r=".8">
+      <stop stop-color="#d3ff65"/><stop offset=".52" stop-color="#95e03c"/><stop offset="1" stop-color="#39b642"/>
+    </radialGradient>
+    <linearGradient id="av-night" x2=".2" y2="1">
+      <stop stop-color="#212583"/><stop offset=".58" stop-color="#7050ce"/><stop offset="1" stop-color="#fe9fde"/>
+    </linearGradient>
+    <radialGradient id="av-light" cx=".38" cy=".44" r=".62">
+      <stop stop-color="#fffff4"/><stop offset=".72" stop-color="#fff588"/><stop offset="1" stop-color="#ffb12c"/>
+    </radialGradient>
+    <linearGradient id="av-rose" x2="0" y2="1">
+      <stop stop-color="#ff8faf"/><stop offset=".75" stop-color="#ffdfed"/><stop offset="1" stop-color="#ff96b8"/>
+    </linearGradient>
+    <linearGradient id="av-candy" x2=".1" y2="1">
+      <stop stop-color="#ffb49a"/><stop offset=".48" stop-color="#ff5060"/><stop offset="1" stop-color="#d32352"/>
+    </linearGradient>
+    <linearGradient id="av-ocean" x2="0" y2="1">
+      <stop stop-color="#066aca"/><stop offset=".5" stop-color="#0cd4d9"/><stop offset="1" stop-color="#abffdb"/>
+    </linearGradient>
+    <linearGradient id="av-arcade" x2="1" y2="1">
+      <stop stop-color="#34396a"/><stop offset="1" stop-color="#8159d8"/>
+    </linearGradient>
+    <radialGradient id="av-pool" cy=".4" r=".7">
+      <stop stop-color="#fffae4"/><stop offset="1" stop-color="#50cfdf"/>
+    </radialGradient>
+    <linearGradient id="av-blueberry" x2="0" y2="1">
+      <stop stop-color="#9cf5ff"/><stop offset=".58" stop-color="#3ab3fa"/><stop offset="1" stop-color="#1881da"/>
+    </linearGradient>
+    <path id="av-spark" d="M0-6Q.7-.8 5 0Q.7.7 0 6Q-.8.7-5 0Q-.8-.8 0-6Z"/>
+    <g id="av-eye">
+      <ellipse rx="2.75" ry="3.5"/><circle cx="-.75" cy="-1.2" r="1.08" fill="white"/>
+    </g>
+    <g id="av-cloud">
+      <path fill="#dffaff" d="M0 15Q0 7 8 8C9-2 25-2 25 8Q33 7 34 15Z"/>
+      <path fill="white" d="M1 13Q2 8 9 9C12-3 26 2 24 10Q31 8 33 13Z"/>
+    </g>
+  </defs>
+
+  <symbol id="av-me" viewBox="0 0 64 64">
+    <path fill="url(#av-ice)" d="M0 0H64V64H0Z"/>
+    <g fill="white">
+      <use href="#av-spark" x="7" y="13"/><use href="#av-spark" x="57" y="21"/>
+      <circle cx="54" cy="6" r="2" opacity=".75"/><circle cx="4" cy="23" r="1.6"/>
+    </g>
+    <path d="M10 37C10-4 54-4 54 37" fill="none" stroke="#204577" stroke-width="7"/>
+    <path d="M10 36C10-6 54-6 54 36" fill="none" stroke="#55caff" stroke-width="3"/>
+    <g stroke="#325f8a" stroke-width="1.6" fill="url(#av-white)" stroke-linejoin="round">
+      <path d="M17 66Q16 47 32 47Q48 47 47 66"/>
+      <path d="M11 28Q8 17 12 11Q19 12 25 19Q32 17 39 19Q46 12 52 11Q56 19 53 29C63 47 48 55 32 55S2 47 11 28Z"/>
+    </g>
+    <path d="M14 25L14 16Q18 17 21 21ZM50 25L50 16Q46 17 43 21Z" fill="#ff9fbd"/>
+    <path fill="#3999f2" d="M18 51Q32 58 46 51L45 57Q32 64 19 57Z"/>
+    <circle cx="32" cy="59" r="4" fill="url(#av-light)" stroke="#c57a12"/>
+    <g fill="#203558">
+      <use href="#av-eye" x="22" y="35"/><use href="#av-eye" x="42" y="35"/>
+      <path d="M29.5 38Q32 37 34.5 38L32 41Z"/>
+    </g>
+    <path d="M26.5 42Q29 46 32 41Q35 46 37.5 42" fill="none" stroke="#203558" stroke-width="1.65" stroke-linecap="round"/>
+    <path d="M15 41H20M44 41H49" stroke="#ffadad" stroke-width="3.5" stroke-linecap="round"/>
+    <g fill="url(#av-cobalt)" stroke="#21477f" stroke-width="1.5">
+      <rect x="3" y="29" width="10" height="17" rx="4.5"/><rect x="51" y="29" width="10" height="17" rx="4.5"/>
+    </g>
+    <path d="M7 33V38M55 33V38" stroke="#b7f7ff" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="av-sun" viewBox="0 0 64 64">
+    <path fill="url(#av-honey)" d="M0 0H64V64H0Z"/>
+    <path d="M32 34L0 7V0H8ZM32 34L28 0H36ZM32 34L59 0H64V9ZM32 34L64 23V34ZM32 34L0 22V33Z" fill="white" opacity=".35"/>
+    <path d="M13 65Q18 50 32 50T51 65" fill="url(#av-tangerine)" stroke="#bb4d19" stroke-width="1.5"/>
+    <path d="M25 63L18 50H46L39 63L37 61L32 65L27 61Z" fill="#fff4cd"/>
+    <path d="M10 29C8 23 6 11 10 7Q17 7 25 18Q32 16 39 18Q47 7 54 7C58 11 56 23 54 29L61 40L56 39L58 45C50 46 42 55 32 55S14 46 6 45L8 39L3 40Z" fill="url(#av-tangerine)" stroke="#ae491c" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M13 26Q10 18 12 12Q18 15 21 20ZM51 26Q54 18 52 12Q46 15 43 20Z" fill="#8c412a"/>
+    <path d="M14 24L14 17L19 21ZM50 24L50 17L45 21Z" fill="#ffb191"/>
+    <path d="M7.5 44L9.5 38L6 39C15 30 23 41 32 42C41 41 49 30 58 39L54.5 38L56.5 44C47 46 41 54 32 54S17 46 7.5 44Z" fill="#fff9dd"/>
+    <g fill="#492639">
+      <use href="#av-eye" x="21" y="33"/><use href="#av-eye" x="43" y="33"/>
+      <path d="M28.5 40Q32 38 35.5 40Q35 43 32 44Q29 43 28.5 40Z"/>
+    </g>
+    <path d="M26 44Q29 48 32 43Q35 48 38 44" fill="none" stroke="#572637" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M14 40H19M45 40H50" stroke="#ffada3" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M19 27L22 26M42 26L45 27" stroke="#ffedb6" stroke-width="2.5" stroke-linecap="round"/>
+    <use href="#av-spark" x="32" y="8" fill="white"/>
+  </symbol>
+
+  <symbol id="av-sky" viewBox="0 0 64 64">
+    <path fill="url(#av-summer)" d="M0 0H64V64H0Z"/>
+    <circle cx="9" cy="8" r="14" fill="white" opacity=".12"/>
+    <circle cx="9" cy="8" r="8" fill="#fffad9" opacity=".8"/>
+    <use href="#av-cloud" transform="translate(-10 14) scale(.9)"/>
+    <use href="#av-cloud" transform="translate(42 28) scale(.8)"/>
+    <use href="#av-cloud" transform="translate(23 42) scale(1.5)"/>
+    <use href="#av-cloud" transform="translate(-7 46) scale(1.3)"/>
+    <path d="M-2 46Q17 50 26 37" stroke="white" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+    <g stroke-linejoin="round" transform="rotate(-7 32 30)">
+      <path d="M7 27L57 12L42 48L30 38L21 43L22 32Z" fill="#fff" stroke="#1c7ec0" stroke-width="1.5"/>
+      <path d="M21 43L22 32L57 12L28 36Z" fill="#71befa"/>
+      <path d="M21 43L28 36L32 39Z" fill="#1f68ae"/>
+      <path d="M28 36L56 13L42 47Z" fill="url(#av-white)"/>
+    </g>
+    <use href="#av-spark" x="31" y="10" fill="white"/>
+  </symbol>
+
+  <symbol id="av-green" viewBox="0 0 64 64">
+    <path fill="url(#av-mint)" d="M0 0H64V64H0Z"/>
+    <g fill="white" opacity=".6">
+      <circle cx="4" cy="20" r="11"/><circle cx="51" cy="0" r="13"/><circle cx="60" cy="40" r="4"/>
+    </g>
+    <ellipse cx="32" cy="59" rx="28" ry="6" fill="#27ae72"/>
+    <path fill="url(#av-lime)" stroke="#257846" stroke-width="1.8" d="M8 29C1 11 23 3 28 18H36C41 3 63 11 56 29C67 48 50 56 32 56S-3 48 8 29Z"/>
+    <ellipse cx="32" cy="45" rx="19" ry="10" fill="#f5ffcf"/>
+    <g fill="white" stroke="#619932">
+      <circle cx="17" cy="22" r="8"/><circle cx="47" cy="22" r="8"/>
+    </g>
+    <g fill="#153e39" transform="translate(0 -6) scale(1.28)">
+      <use href="#av-eye" x="14" y="22"/><use href="#av-eye" x="36" y="22"/>
+    </g>
+    <path d="M10 35H17M47 35H54" stroke="#ffac93" stroke-width="4" stroke-linecap="round"/>
+    <path d="M19 37Q32 41 45 37C42 51 22 51 19 37Z" fill="#63343a" stroke="#3e322c" stroke-width="1.4"/>
+    <path d="M24 44Q32 40 40 44Q32 51 24 44Z" fill="#ff8088"/>
+    <path d="M19 58L16 53M23 57L23 52M45 58L48 53M41 57L41 52" stroke="#b8ef51" stroke-width="4" stroke-linecap="round"/>
+    <use href="#av-spark" x="32" y="8" fill="white"/>
+  </symbol>
+
+  <symbol id="av-moon" viewBox="0 0 64 64">
+    <path fill="url(#av-night)" d="M0 0H64V64H0Z"/>
+    <circle cx="29" cy="30" r="26" fill="#f4ceff" opacity=".15"/>
+    <circle cx="29" cy="30" r="22" fill="#fce3ff" opacity=".16"/>
+    <path d="M33 9A21 21 0 1 0 49 39C27 47 15 19 33 9Z" fill="url(#av-light)" stroke="#ffffb0" stroke-width="1.4"/>
+    <path d="M38 26L42 20L41 13L48 16L54 13L53 20L57 26L50 26L47 32L44 26Z" fill="url(#av-light)" transform="rotate(22 47 21)"/>
+    <g fill="white">
+      <use href="#av-spark" x="10" y="10"/><use href="#av-spark" x="57" y="35"/>
+      <circle cx="30" cy="22" r="1.4"/><circle cx="55" cy="6" r="1.2"/>
+      <circle cx="35" cy="31" r="1.2"/><circle cx="6" cy="40" r="1.5"/>
+    </g>
+    <use href="#av-cloud" transform="translate(-9 46) scale(1.3)" opacity=".66"/>
+    <use href="#av-cloud" transform="translate(22 43) scale(1.5)" opacity=".9"/>
+  </symbol>
+
+  <symbol id="av-pink" viewBox="0 0 64 64">
+    <path fill="url(#av-rose)" d="M0 0H64V64H0Z"/>
+    <path d="M0 0L64 64M-32 0L32 64M32 0L96 64M64 0L0 64M96 0L32 64M32 0L-32 64" stroke="white" stroke-width="7" opacity=".2"/>
+    <path d="M16 67Q15 49 32 49T48 67" stroke="#99475f" fill="url(#av-candy)" stroke-width="1.5"/>
+    <path d="M16 27C1 4 21-7 26 23Q32 22 38 23C43-7 63 4 48 27C66 44 54 57 32 57S-2 44 16 27Z" fill="#fffdf5" stroke="#a6566e" stroke-width="1.7"/>
+    <path d="M19 24C10 7 19 3 23 23ZM45 24C54 7 45 3 41 23Z" fill="#ffb2c7"/>
+    <g fill="#583045">
+      <use href="#av-eye" x="22" y="39"/><use href="#av-eye" x="42" y="39"/>
+    </g>
+    <path d="M29.5 44L34.5 47.5M29.5 47.5L34.5 44" stroke="#583045" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M14 45H19M45 45H50" stroke="#ffb1bd" stroke-width="4" stroke-linecap="round"/>
+    <g transform="translate(46 24) rotate(22)" fill="url(#av-candy)" stroke="#b22d57" stroke-width="1.2">
+      <path d="M0 0Q-12-12-11 0Q-12 12 0 0Q12 12 11 0Q12-12 0 0Z"/>
+      <circle r="3.3" fill="#ff627f"/>
+    </g>
+    <use href="#av-spark" x="8" y="22" fill="white"/>
+  </symbol>
+
+  <symbol id="av-sea" viewBox="0 0 64 64">
+    <path fill="url(#av-summer)" d="M0 0H64V64H0Z"/>
+    <circle cx="49" cy="18" r="13" fill="#fffac0" opacity=".3"/>
+    <circle cx="49" cy="18" r="8" fill="url(#av-light)"/>
+    <use href="#av-cloud" transform="translate(36 19) scale(1.1)"/>
+    <path d="M0 36H64V64H0Z" fill="url(#av-ocean)"/>
+    <path d="M0 44Q18 41 31 49T64 57V64H0Z" fill="url(#av-honey)" stroke="#e7fffa" stroke-width="3"/>
+    <path d="M42 41H57M36 45H46M54 49H64" stroke="#a3ffef" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M7 54Q19 41 18 21H22Q23 40 15 54Z" fill="#bc6325" stroke="#7b471b" stroke-width="1.5"/>
+    <path d="M16 41L20 42M18 33L22 34M13 48L17 49" stroke="#f7ac60" stroke-width="2.4"/>
+    <path d="M20 21Q6 18 1 32Q-1 18 14 17Q8 14 1 16Q9 6 19 15Q20 4 33 4Q26 10 25 15Q32 9 42 18Q31 16 25 20Q39 20 35 34Q30 24 22 23Q17 34 7 35Q16 28 15 23Z" fill="url(#av-lime)" stroke="#16713e" stroke-linejoin="round" stroke-width="1.6"/>
+    <circle cx="21" cy="23" r="3.2" fill="#8c4824"/><circle cx="16" cy="24" r="2.8" fill="#ad6927"/>
+    <use href="#av-spark" x="51" y="42" fill="white"/>
+  </symbol>
+
+  <symbol id="av-game" viewBox="0 0 64 64">
+    <path fill="url(#av-arcade)" d="M0 0H64V64H0Z"/>
+    <g shape-rendering="crispEdges">
+      <path d="M2 10H5V7H8V10H11V13H8V16H5V13H2ZM52 8H55V5H58V8H61V11H58V14H55V11H52ZM28 54H31V51H34V54H37V57H34V60H31V57H28Z" fill="#ffec75"/>
+      <path d="M34 0V8H25V13H33V21" fill="none" stroke="#111d4c" stroke-width="4"/>
+      <path d="M11 16H53V20H58V27H62V51H58V55H47V51H43V47H21V51H17V55H6V51H2V27H6V20H11Z" fill="#111d4c"/>
+      <path d="M11 20H53V24H55V29H58V47H55V51H48V47H44V43H20V47H16V51H9V47H6V29H9V24H11Z" fill="#80aff2"/>
+      <path d="M11 20H53V24H55V29H58V42H55V46H48V42H44V39H20V42H16V46H9V42H6V29H9V24H11Z" fill="#eafaff"/>
+      <path d="M15 24H21V29H26V35H21V40H15V35H10V29H15Z" fill="#263564"/>
+      <path d="M39 31H46V38H39Z" fill="#ff455b"/><path d="M48 25H55V32H48Z" fill="#fcaf2c"/>
+      <path d="M28 33H32V36H28ZM33 33H37V36H33Z" fill="#586da3"/>
+      <path d="M12 20H50V23H12Z" fill="white"/>
+    </g>
+  </symbol>
+
+  <symbol id="av-gram" viewBox="0 0 64 64">
+    <path fill="url(#av-pool)" d="M0 0H64V64H0Z"/>
+    <path d="M-8 48L40 0H52L-8 60ZM22 64L64 22V32L32 64Z" fill="white" opacity=".35"/>
+    <g transform="rotate(-9 32 32)" stroke-width="1.6" stroke="#45384d">
+      <rect x="10" y="13" width="12" height="7" rx="2" fill="#f44a51"/>
+      <path d="M22 19L26 11H40L44 19Z" fill="url(#av-white)"/>
+      <rect x="5" y="18" width="54" height="34" rx="6" fill="url(#av-candy)"/>
+      <path d="M5 26V24Q5 18 11 18H53Q59 18 59 24V26Z" fill="url(#av-white)"/>
+      <rect x="47" y="20" width="8" height="4" rx="1" fill="#fff78f" stroke-width="1"/>
+      <circle cx="32" cy="34" r="15" fill="#a72f45"/>
+      <circle cx="32" cy="33" r="14" fill="url(#av-white)"/>
+      <circle cx="32" cy="33" r="10" fill="#1c3456"/>
+      <circle cx="32" cy="33" r="7" fill="url(#av-cobalt)" stroke="none"/>
+      <circle cx="29" cy="30" r="3.3" fill="white" stroke="none"/>
+      <path d="M11 31V43M15 31V43" stroke="#ff9c99" stroke-linecap="round"/>
+    </g>
+    <use href="#av-spark" x="54" y="10" fill="white"/>
+  </symbol>
+
+  <symbol id="av-group" viewBox="0 0 64 64">
+    <path fill="url(#av-ice)" d="M0 0H64V64H0Z"/>
+    <path d="M0 46L64 18V64H0Z" fill="#fff" opacity=".3"/>
+    <g stroke-linejoin="round" stroke-width="1.7">
+      <path d="M33 35Q19 44 10 48L13 38C-5 27 6 7 23 7C37 7 46 18 40 30Z" fill="url(#av-lime)" stroke="#347e45"/>
+      <path d="M16 28C8 12 31 4 48 11C63 18 64 34 51 40L55 48L38 43Z" fill="url(#av-honey)" stroke="#d88224"/>
+      <path d="M31 23C8 23 2 46 23 53L19 61L35 55C61 54 61 23 31 23Z" fill="url(#av-blueberry)" stroke="#146fb6"/>
+    </g>
+    <path d="M15 36C20 22 44 21 50 35Q32 29 15 36Z" fill="white" opacity=".42"/>
+    <g fill="white">
+      <circle cx="24" cy="40" r="2.8"/><circle cx="33" cy="40" r="2.8"/><circle cx="42" cy="40" r="2.8"/>
+      <use href="#av-spark" x="55" y="8"/>
+    </g>
+  </symbol>
+</svg>

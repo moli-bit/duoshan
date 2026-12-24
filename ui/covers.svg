@@ -1,0 +1,339 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="cv-paper" x2=".14" y2="1">
+      <stop stop-color="#dbe5c8"/><stop offset=".55" stop-color="#faf0c7"/><stop offset="1" stop-color="#7d9f78"/>
+    </linearGradient>
+    <linearGradient id="cv-jade" x2=".5" y2="1">
+      <stop stop-color="#76c3ad"/><stop offset="1" stop-color="#155655"/>
+    </linearGradient>
+    <linearGradient id="cv-wood" x2="0" y2="1">
+      <stop stop-color="#ffffe6"/><stop offset="1" stop-color="#e2cb92"/>
+    </linearGradient>
+    <g id="cv-piece">
+      <ellipse cy="3" rx="12" ry="11" fill="#45382c" opacity=".42"/>
+      <circle cy="1.7" r="11.6" fill="#a0754e" stroke="#65422d"/>
+      <circle r="11.4" fill="url(#cv-wood)" stroke="#877147"/>
+      <circle r="9.4" stroke="currentColor" stroke-width=".9" fill="none"/>
+    </g>
+    <g id="cv-soldier" color="#a53625">
+      <use href="#cv-piece"/><text text-anchor="middle" y="5" fill="currentColor" font-family="KaiTi,serif" font-weight="bold" font-size="14">卒</text>
+    </g>
+    <g id="cv-pine" fill="#2a6457">
+      <path d="M0 1 4-24 5 1ZM-7-5 4-15 16-5ZM-5-10 4-19 12-10ZM0-16 4-24 9-16Z"/>
+      <path d="M-5-7 3-14 1-8ZM-2-12 4-18 3-13Z" fill="#7db693"/>
+    </g>
+    <g id="cv-flag">
+      <path d="M0 3V-31" stroke="#573320" stroke-width="1.6"/>
+      <circle cy="-32" r="1.8" fill="#dcad4a"/>
+      <path d="M1-30Q10-33 15-27L11-20 16-15Q9-20 1-16Z" fill="#b84028"/>
+      <path d="M3-28L12-27 8-24 11-20 3-21Z" fill="#fcce7d"/>
+    </g>
+    <radialGradient id="cv-dusk" cx=".58" cy=".43" r=".76">
+      <stop stop-color="#ffac4d"/><stop offset=".34" stop-color="#eb3829"/><stop offset=".69" stop-color="#811128"/><stop offset="1" stop-color="#221129"/>
+    </radialGradient>
+    <linearGradient id="cv-moon" x2="0" y2="1">
+      <stop stop-color="#fff1b5"/><stop offset=".51" stop-color="#fc9847"/><stop offset="1" stop-color="#ff5430"/>
+    </linearGradient>
+    <linearGradient id="cv-ember" x2=".15" y2="1">
+      <stop stop-color="#ffce59"/><stop offset=".46" stop-color="#ff4627"/><stop offset="1" stop-color="#a71326"/>
+    </linearGradient>
+    <g id="cv-lantern">
+      <path d="M0-48V21M-2 11V20M2 11V21" stroke="#ffb44d" stroke-width="1"/>
+      <rect x="-4" y="-12" width="8" height="24" rx="1" fill="#602030"/>
+      <ellipse rx="9" ry="10" fill="url(#cv-ember)" stroke="#ffab35" stroke-width=".9"/>
+      <path d="M-2-9Q-9 0-2 9M2-9Q9 0 2 9M0-9V9" fill="none" stroke="#ffdb5d" opacity=".78"/>
+    </g>
+    <g id="cv-temple">
+      <path d="M-20 0V-23H20V0ZM-15-24V-39H15V-24ZM-9-40V-53H9V-40Z" fill="#341427"/>
+      <path d="M-17-20H17V-9H-17ZM-13-36H13V-29H-13ZM-7-50H7V-44H-7Z" fill="#ff7832"/>
+      <path d="M-14-20V-9M-9-20V-9M-4-20V-9M4-20V-9M9-20V-9M14-20V-9M-10-36V-29M-5-36V-29M5-36V-29M10-36V-29M-4-50V-44M4-50V-44M0 0V-76" stroke="#451326" stroke-width="2.3"/>
+      <path d="M-33-31Q-24-25 0-37Q24-25 33-31L21-22H-21ZM-26-47Q-14-42 0-51Q14-42 26-47L15-38H-15ZM-20-58Q-6-55 0-70Q6-55 20-58L10-51H-10Z" fill="#211127" stroke="#68172b" stroke-width=".8"/>
+      <path d="M-31-31Q-23-26-10-33M9-33Q23-26 32-31M-25-47Q-14-43-6-48M-19-58Q-8-55-1-68" fill="none" stroke="#ff8451"/>
+    </g>
+    <linearGradient id="cv-mango" x2="0" y2="1">
+      <stop stop-color="#ffb40e"/><stop offset=".5" stop-color="#ffe761"/><stop offset="1" stop-color="#ff8824"/>
+    </linearGradient>
+    <radialGradient id="cv-orange" cx=".4" cy=".27" r=".8">
+      <stop stop-color="#ffe755"/><stop offset=".6" stop-color="#ffab08"/><stop offset="1" stop-color="#ff6b0b"/>
+    </radialGradient>
+    <g id="cv-citrus">
+      <circle r="11" fill="url(#cv-orange)" stroke="#b44c13" stroke-width="1.6"/>
+      <path d="M-7-4Q-6-7-3-7" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M-1-10Q-3-18 11-17Q7-8-1-10Z" fill="#75cf2a" stroke="#56791e" stroke-width="1.2"/>
+    </g>
+    <g id="cv-kitty" stroke="#63322a" stroke-linejoin="round">
+      <path d="M-23-11Q-27-34-20-31L-9-22Q0-25 9-22L20-31Q27-34 23-11C31 11 23 22 0 22S-31 11-23-11Z" stroke-width="2.6" fill="currentColor"/>
+      <path d="M-20-16V-25L-14-20ZM20-16V-25L14-20Z" stroke="none" fill="#ff9394"/>
+      <path d="M-6-22L-5-15M0-23V-13M6-22L5-15" stroke-width="3" stroke-linecap="round" opacity=".22"/>
+      <ellipse cy="9" rx="20" ry="11" fill="#fff9dc" stroke="none" opacity=".74"/>
+      <g fill="#4b271f" stroke="none">
+        <ellipse cx="-10" cy="-3" rx="3" ry="4"/><ellipse cx="10" cy="-3" rx="3" ry="4"/>
+        <circle cx="-11" cy="-4" r="1.1" fill="white"/><circle cx="9" cy="-4" r="1.1" fill="white"/>
+        <ellipse cx="-16" cy="3" rx="5" ry="2.6" fill="#ff9093"/><ellipse cx="16" cy="3" rx="5" ry="2.6" fill="#ff9093"/>
+      </g>
+      <path d="M-5 4Q-3 8 0 4Q3 8 5 4M-1 2H1L0 4Z" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+      <path d="M-23-1L-29-3M-22 4L-29 5M23-1L29-3M22 4L29 5" stroke-width="1.6" fill="none"/>
+    </g>
+    <g id="cv-sweet">
+      <path d="M-4-3L-13-8V8L-4 3M4-3L13-8V8L4 3" fill="#ff99a8" stroke="#a53636" stroke-width="1.5" stroke-linejoin="round"/>
+      <circle r="7.2" fill="#f44275" stroke="#a53636" stroke-width="1.5"/>
+      <path d="M-4-5Q1-6-2 6M2-6Q7-2 3 5" stroke="#fff4e8" stroke-width="2" fill="none"/>
+    </g>
+    <linearGradient id="cv-peach" x2="0" y2="1">
+      <stop stop-color="#ffaf93"/><stop offset=".64" stop-color="#ffe6ad"/><stop offset="1" stop-color="#ffc583"/>
+    </linearGradient>
+    <g id="cv-plant">
+      <path d="M0 0V-20M0-4L-8-12M0-7L7-16" stroke="#358154" stroke-width="1.4"/>
+      <path d="M-1-4Q-14-4-11-14Q-3-15-1-4M1-7Q1-18 10-17Q10-8 1-7" fill="#50b97c" stroke="#34765e" stroke-width=".8"/>
+      <ellipse cx="-1" cy="-19" rx="3.5" ry="6" fill="#92c956" transform="rotate(-10 -1 -19)"/>
+      <path d="M-6-3H6L4 7H-4Z" fill="#f38758" stroke="#954a43"/>
+      <path d="M-7-3H7" stroke="#fff1b9" stroke-width="2"/>
+    </g>
+    <g id="cv-window">
+      <rect width="22" height="22" rx="1" fill="#85d7de" stroke="#c67854" stroke-width="2"/>
+      <path d="M1 3L8 1 1 9ZM4 21L21 4V9L10 21Z" fill="#c6f7f3"/>
+      <path d="M11 1V21M0 12H22" stroke="#fff8d9" stroke-width="2"/>
+      <path d="M-2 22.5H24" stroke="#b25b55" stroke-width="2.8"/>
+    </g>
+    <g id="cv-lamp">
+      <path d="M0 0V9" stroke="#7d474a" stroke-width="1.5"/>
+      <circle cy="12" r="4.2" fill="#fffde4"/>
+      <path d="M-8 12Q-6 5 0 5Q6 5 8 12Z" fill="#ffe15e" stroke="#bd6638"/>
+    </g>
+    <path id="cv-star" d="M0-8Q1-1 7 0Q1 1 0 8Q-1 1-7 0Q-1-1 0-8Z"/>
+  </defs>
+
+  <symbol id="cover-tiles" viewBox="0 0 180 240">
+    <path d="M0 0H180V240H0Z" fill="url(#cv-paper)"/>
+    <circle cx="132" cy="40" r="29" fill="#edb47f" opacity=".68"/>
+    <path d="M0 35L15 22 34 44 67 33 82 52 104 27 125 46 150 29 180 58V116H0Z" fill="#91a693" opacity=".48"/>
+    <path d="M0 78L34 42 58 60 78 43 126 75 169 33 180 43V98H0Z" fill="#699384" opacity=".74"/>
+    <path d="M-4 23H48L32 26H0M110 42H184L138 47H100ZM0 52H73L28 56H0" fill="#fff6dc" opacity=".85"/>
+    <g transform="rotate(-4 89 28)" font-family="KaiTi, STKaiti, serif" font-weight="900" font-size="28" fill="#234942" text-anchor="middle">
+      <text x="87" y="38" stroke="#fff6d8" stroke-width="4" paint-order="stroke">掌上谈兵</text>
+      <rect x="159" y="13" width="12" height="25" rx="1" fill="#b24030"/>
+      <text x="165" y="24" font-size="10" fill="#fffbd5">长<tspan x="165" dy="11">坂</tspan></text>
+    </g>
+    <path d="M5 59H175V217H5Z" fill="#674932" stroke="#3a5143" stroke-width="2"/>
+    <path d="M5 55H175V213H5Z" fill="#dbcb9a" stroke="#916b43" stroke-width="2"/>
+    <rect x="9" y="59" width="162" height="150" fill="#eee4bd" stroke="#775137" stroke-width="1.6"/>
+    <path d="M10 131Q57 140 86 130T170 129V151Q131 141 96 151T10 153Z" fill="#8eb9ab"/>
+    <path d="M13 138L57 143 77 138M92 136Q118 128 161 135M34 150L76 145M102 145L135 140" stroke="#fffeda" stroke-width="2" fill="none" opacity=".8"/>
+    <g fill="none" stroke="#997444" stroke-width=".85">
+      <rect x="22" y="71" width="136" height="126"/>
+      <path d="M49 71V197M76 71V197M104 71V197M131 71V197M22 96H158M22 121H158M22 147H158M22 172H158M49 71L104 121M104 71L49 121M76 147L131 197M131 147L76 197"/>
+    </g>
+    <use href="#cv-soldier" x="22" y="96"/>
+    <use href="#cv-soldier" x="49" y="71"/>
+    <use href="#cv-soldier" x="104" y="71"/>
+    <use href="#cv-soldier" x="158" y="121"/>
+    <use href="#cv-soldier" x="131" y="147"/>
+    <use href="#cv-piece" x="131" y="96" color="#a53625"/>
+    <text x="131" y="101" fill="#a53625" text-anchor="middle" font-family="KaiTi,serif" font-size="14" font-weight="bold">将</text>
+    <use href="#cv-piece" x="49" y="171" color="#165d5c"/>
+    <text x="49" y="176" fill="#165d5c" text-anchor="middle" font-family="KaiTi,serif" font-size="14" font-weight="bold">马</text>
+    <use href="#cv-piece" x="104" y="197" color="#165d5c"/>
+    <text x="104" y="202" fill="#165d5c" text-anchor="middle" font-family="KaiTi,serif" font-size="14" font-weight="bold">斗</text>
+    <path d="M70 170H102V149L97 155M102 149L107 155" stroke="#3a905d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g stroke="#25494a" stroke-width="1.9" stroke-linejoin="round">
+      <ellipse cx="75" cy="152" rx="32" ry="6" fill="#2b5945" stroke="none" opacity=".25"/>
+      <path d="M63 123Q43 117 39 134L31 135Q40 145 55 134" fill="#9a6251"/>
+      <path d="M54 127Q45 133 52 147L50 151H56L63 139L71 151H76L71 139H86L99 145L105 142L94 134L99 122L107 128L114 122L107 108L108 101L100 105L94 100L92 108L83 126Z" fill="#fff9df"/>
+      <path d="M89 106L79 118L86 124L99 106ZM54 128L60 140H79L87 126Z" fill="url(#cv-jade)"/>
+      <path d="M96 111L110 125M105 119L114 116M101 112H103" stroke="#874431"/>
+      <path d="M65 106Q47 109 37 126Q60 117 67 128" fill="#c43d2a"/>
+      <path d="M61 109L78 106L87 128L60 130Z" fill="url(#cv-jade)"/>
+      <path d="M61 131L72 131L68 143H75L80 129" fill="#314956"/>
+      <path d="M55 101Q51 90 63 84Q80 78 87 93Q91 107 79 111Q62 114 55 101Z" fill="#ffce99"/>
+      <path d="M72 84C65 67 50 76 43 83C60 80 54 95 72 84Z" fill="#d63c23"/>
+      <path d="M54 109Q45 86 64 82Q79 77 88 96L62 94L61 108Z" fill="url(#cv-jade)"/>
+      <path d="M56 93L87 95M66 86L74 96" stroke="#ffdb7c" stroke-width="3"/>
+      <path d="M72 98L75 99V103M83 99L84 102M43 139L115 84" stroke="#513735" stroke-width="2.8"/>
+      <path d="M109 88L123 78L116 90Z" fill="#f3fdff"/>
+      <path d="M108 91Q98 92 95 103Q101 98 110 98" fill="#c63725" stroke="none"/>
+      <circle cx="79" cy="114" r="4" fill="#ffd6a4"/>
+    </g>
+    <path d="M0 205L34 215L53 204L100 220L152 196L180 180V240H0Z" fill="#618976"/>
+    <path d="M0 205L53 227L96 221L131 231L180 202V240H0Z" fill="#3c6b60"/>
+    <use href="#cv-pine" x="12" y="217"/><use href="#cv-pine" x="24" y="228"/>
+    <use href="#cv-pine" transform="translate(145 222) scale(1.45)"/>
+    <use href="#cv-pine" transform="translate(161 206) scale(1.2)"/>
+    <use href="#cv-flag" x="18" y="82"/><use href="#cv-flag" x="152" y="81"/>
+    <path d="M0 235L42 225L64 240H0ZM98 238L141 219L180 224V240Z" fill="#294e4c"/>
+  </symbol>
+
+  <symbol id="cover-fantasy" viewBox="0 0 180 240">
+    <path fill="url(#cv-dusk)" d="M0 0H180V240H0Z"/>
+    <circle cx="103" cy="92" r="59" fill="#ff974c" opacity=".19"/>
+    <circle cx="103" cy="92" r="54" fill="url(#cv-moon)"/>
+    <path d="M2 89H63L109 84L56 84ZM115 54L170 52L180 47V57ZM100 105H180V99Z" fill="#b51a28" opacity=".44"/>
+    <path d="M0 127L18 81 34 115 46 89 57 119 69 94 83 121 107 96 117 111 152 75 168 93 180 67V162H0Z" fill="#ad2029" opacity=".8"/>
+    <path d="M0 100L15 61 39 126 54 113 88 154 119 127 130 95 140 117 172 75 180 74V177H0Z" fill="#701327"/>
+    <use href="#cv-temple" transform="translate(143 144) scale(.83)"/>
+    <use href="#cv-temple" transform="translate(172 163) scale(.74)"/>
+    <use href="#cv-temple" transform="translate(35 169) scale(1.17)"/>
+    <path d="M0 130L34 157L84 166L127 139L158 152L180 134V240H0Z" fill="#301126"/>
+    <path d="M-8 145Q16 149 60 130L89 149L70 147L66 153H11L8 168L0 177Z" fill="#190f20"/>
+    <path d="M0 150L45 142L60 130L83 145M111 154Q160 169 180 142" stroke="#ff5b27" stroke-width="1.5" fill="none"/>
+    <path d="M0 0H30L12 8L61 25L26 20L16 36L17 20L0 16ZM180 0H159L166 9L149 13L135 9L146 18L166 13L150 39L172 19L180 26Z" fill="#1a0c1f"/>
+    <use href="#cv-lantern" transform="translate(17 56) scale(1.15)"/>
+    <use href="#cv-lantern" transform="translate(165 51) scale(.83)"/>
+    <use href="#cv-lantern" transform="translate(146 71) scale(.45)"/>
+    <use href="#cv-lantern" transform="translate(46 166) scale(.56)"/>
+    <g fill="#341024">
+      <path d="M81 78L89 80L94 75L90 83ZM101 69L108 72L114 68L108 75ZM116 82L122 84L127 80L122 87Z"/>
+    </g>
+    <g transform="rotate(-6 90 37)" font-family="KaiTi,STKaiti,serif" font-size="36" text-anchor="middle" font-weight="900">
+      <text x="88" y="51" fill="#ffcc74" stroke="#641425" stroke-width="4.7" paint-order="stroke">镇邪人</text>
+      <text x="87" y="49" fill="#ffefb3" stroke="#fff1be" stroke-width=".8">镇邪人</text>
+      <path d="M42 54L124 52L90 56Z" fill="#ffd07a"/>
+    </g>
+    <path d="M0 230L36 204L74 211L99 188L126 196L150 184L180 166V240H0Z" fill="#160b1a"/>
+    <path d="M13 223L89 198L151 184L122 198L152 196L105 215L73 214Z" fill="#601125"/>
+    <path d="M98 157L164 86L102 165Z" fill="#fff6b5" stroke="#ff8644" stroke-width="1.8"/>
+    <path d="M95 171L111 151M101 147L117 161" stroke="#eab567" stroke-width="4"/>
+    <path d="M85 125L76 140L67 153L52 177L78 167L48 206L79 197L91 177L104 206L121 210L110 183L129 191L105 160L114 158L110 147L94 137L97 125Z" fill="#110d1a" stroke="#c33925" stroke-width="1.3"/>
+    <path d="M78 137Q66 161 31 178L47 179L25 193Q75 186 88 149L104 141L91 133Z" fill="#171020"/>
+    <path d="M55 130L91 101L122 121L111 124L89 123Z" fill="#160c19" stroke="#ffae59" stroke-width="1.3"/>
+    <path d="M91 102L64 127L84 123ZM92 103L104 121L117 120Z" fill="#561020"/>
+    <path d="M85 128H94L98 139L83 135Q63 136 54 116Q35 100 26 117Q32 94 55 110Q74 131 85 128Z" fill="url(#cv-ember)"/>
+    <path d="M87 139L81 160L54 184M98 146L101 157L109 167" stroke="#90211f" stroke-width="2" fill="none"/>
+    <path d="M-4 195Q13 196 22 181L15 204L58 195L9 218L2 240H0ZM141 227Q169 216 180 192V240H101Z" fill="#b42320"/>
+    <g fill="#ffbc51">
+      <use href="#cv-star" x="144" y="108"/><use href="#cv-star" x="44" y="204"/>
+      <path d="M6 178L17 166L11 177ZM137 164L147 157L142 164ZM70 227L84 217L78 225ZM118 221L130 212L126 220ZM160 173L171 160L167 169ZM129 65L135 58L135 64Z"/>
+      <circle cx="34" cy="82" r="1.9"/><circle cx="73" cy="155" r="1.6"/><circle cx="159" cy="198" r="2.1"/>
+      <circle cx="150" cy="219" r="1.2"/><circle cx="37" cy="229" r="2.2"/><circle cx="58" cy="84" r="1.6"/>
+    </g>
+  </symbol>
+
+  <symbol id="cover-kittens" viewBox="0 0 180 240">
+    <path d="M0 0H180V240H0Z" fill="url(#cv-mango)"/>
+    <path d="M90 113L0 36V0ZM90 113L53 0H79ZM90 113L136 0H172ZM90 113L180 55V82ZM90 113L180 128V171ZM90 113L180 230V240H143ZM90 113L79 240H35ZM90 113L0 203V162ZM90 113L0 106V71Z" fill="#fff6ac" opacity=".5"/>
+    <ellipse cx="87" cy="216" rx="84" ry="16" fill="#d76618" opacity=".4"/>
+    <g transform="rotate(-5 90 34)" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="900" stroke-linejoin="round" paint-order="stroke">
+      <text x="90" y="45" fill="#fffdef" stroke="#a93d19" stroke-width="11">梦幻消除战</text>
+      <text x="90" y="42" fill="#fe542c" stroke="#fffcea" stroke-width="7">梦幻消除战</text>
+    </g>
+    <use href="#cv-sweet" transform="translate(158 68) rotate(-26) scale(.92)"/>
+    <use href="#cv-citrus" transform="translate(30 64) rotate(-27)"/>
+    <path d="M15 128L43 106H137L165 128L154 207Q91 217 26 207Z" fill="#b45623" stroke="#713521" stroke-width="3"/>
+    <use href="#cv-kitty" transform="translate(90 87) rotate(-2) scale(1.14)" color="#fff9e9"/>
+    <path d="M82 55Q74 42 93 55Q108 46 99 61Q88 66 82 55Z" fill="#ff5b68" stroke="#883b35" stroke-width="2"/>
+    <use href="#cv-kitty" transform="translate(43 111) rotate(-17) scale(1.09)" color="#ffac35"/>
+    <use href="#cv-kitty" transform="translate(134 111) rotate(15) scale(1.08)" color="#a9dbe9"/>
+    <use href="#cv-citrus" transform="translate(91 119) scale(1.45)"/>
+    <use href="#cv-kitty" transform="translate(114 151) rotate(10) scale(1.1)" color="#ffbe63"/>
+    <use href="#cv-kitty" transform="translate(62 150) rotate(-9) scale(1.13)" color="#fff5d8"/>
+    <path d="M17 157Q90 167 163 157L154 210Q90 219 26 210Z" fill="#ffbf61" stroke="#7e3921" stroke-width="3"/>
+    <path d="M22 171Q92 181 158 171L157 181Q89 190 23 181Z" fill="#e98b36"/>
+    <path d="M16 155Q92 164 164 155L162 168Q90 176 18 168Z" fill="#ffdf87" stroke="#88411e" stroke-width="2.6"/>
+    <path d="M15 155L1 173L18 178L32 158ZM165 155L179 173L162 178L148 158Z" fill="#ffce78" stroke="#88411e" stroke-width="2.6" stroke-linejoin="round"/>
+    <g fill="#fff5da" stroke="#63322a" stroke-width="2.3">
+      <ellipse cx="41" cy="160" rx="10" ry="7"/><ellipse cx="78" cy="163" rx="10" ry="7"/>
+      <ellipse cx="133" cy="161" rx="10" ry="7" fill="#ffc77f"/>
+    </g>
+    <g fill="#ef7633">
+      <path d="M81 199Q90 182 99 199Q102 207 90 205Q78 207 81 199Z"/>
+      <circle cx="78" cy="191" r="3.6"/><circle cx="86" cy="186" r="3.8"/>
+      <circle cx="95" cy="186" r="3.8"/><circle cx="102" cy="191" r="3.6"/>
+    </g>
+    <use href="#cv-citrus" transform="translate(23 205) rotate(-20) scale(1.3)"/>
+    <use href="#cv-citrus" transform="translate(144 210) rotate(-9) scale(1.2)"/>
+    <use href="#cv-citrus" transform="translate(163 199) rotate(24) scale(.92)"/>
+    <use href="#cv-sweet" transform="translate(57 218) rotate(15) scale(1.2)"/>
+    <use href="#cv-sweet" transform="translate(125 222) rotate(-24) scale(.87)"/>
+    <g fill="#fffef8">
+      <use href="#cv-star" x="11" y="90"/><use href="#cv-star" x="168" y="142"/><use href="#cv-star" x="107" y="224"/><use href="#cv-star" x="113" y="10"/>
+    </g>
+  </symbol>
+
+  <symbol id="cover-house" viewBox="0 0 180 240">
+    <path d="M0 0H180V240H0Z" fill="url(#cv-peach)"/>
+    <circle cx="138" cy="38" r="30" fill="#ffecae"/>
+    <path d="M0 26Q13 16 22 23Q36 4 51 24Q63 22 69 30H0ZM111 56Q120 47 134 52Q141 30 165 42Q178 37 180 44V56Z" fill="#fff0d7"/>
+    <path d="M0 82H21V109H159V64H180V222H0Z" fill="#f8a393"/>
+    <path d="M0 212H180V240H0Z" fill="#a9cf8a"/>
+    <path d="M0 225Q76 216 180 226V240H0Z" fill="#ffd99d"/>
+    <g stroke="#a44b43" stroke-width="1.8" stroke-linejoin="round">
+      <rect x="17" y="51" width="146" height="168" fill="#ffaaa0"/>
+      <rect x="23" y="59" width="134" height="45" fill="#ffe5b4"/>
+      <rect x="23" y="112" width="134" height="45" fill="#ffcfac"/>
+      <rect x="23" y="165" width="134" height="46" fill="#ffe5bf"/>
+      <path d="M35 49V23H49V49Z" fill="#f28a75"/>
+      <path d="M27 27L155 27L173 56H7Z" fill="#f06a59"/>
+      <path d="M15 45H165M22 35H159M33 29L19 54M48 29L38 54M62 29L56 54M78 29L75 54M95 29L96 54M112 29L116 54M130 29L135 54M144 29L154 54" stroke="#c24f49" stroke-width="1.1"/>
+      <rect x="8" y="50" width="164" height="7" rx="2" fill="#fff1cd"/>
+      <rect x="46" y="14" width="96" height="30" rx="8" fill="#ffca58" stroke-width="2.4"/>
+      <rect x="46" y="11" width="96" height="29" rx="8" fill="#fff5d5"/>
+    </g>
+    <text x="94" y="32" text-anchor="middle" font-weight="bold" font-size="16" font-family="Microsoft YaHei,sans-serif" stroke-width=".6" stroke="#a84c41" fill="#a84c41">时尚百货城</text>
+    <path d="M23 95H157V103H23ZM23 148H157V156H23ZM23 202H157V210H23Z" fill="#e0a17a"/>
+    <path d="M99 59H104V103H99ZM79 112H84V156H79ZM112 165H117V210H112Z" fill="#ea947c" stroke="#b0534d" stroke-width="1.3"/>
+    <use href="#cv-window" x="38" y="64"/>
+    <use href="#cv-lamp" x="73" y="59"/>
+    <use href="#cv-window" x="117" y="64"/>
+    <g stroke="#9c5451" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M27 97V81Q27 77 33 79V90H74V97Z" fill="#d37d52"/>
+      <rect x="32" y="84" width="43" height="11" rx="4" fill="#fff6d7"/>
+      <rect x="35" y="81" width="16" height="7" rx="4" fill="#fffdf5"/>
+      <path d="M49 84H72Q77 84 77 90V96H47Z" fill="#ff879a"/>
+      <path d="M53 88H72M54 92H66" stroke="#ffcabe" stroke-width="1.8"/>
+      <path d="M28 96H76V100H28Z" fill="#b57054"/>
+      <rect x="80" y="89" width="15" height="11" rx="1" fill="#f4ad67"/>
+      <path d="M81 94H94M87 88V81"/>
+      <path d="M81 83L84 75H90L93 83Z" fill="#ffe678"/>
+      <rect x="110" y="86" width="33" height="5" rx="1" fill="#f9b46b"/>
+      <path d="M113 91V100M141 91V100M128 85V81M121 86H133" stroke-width="2"/>
+      <rect x="118" y="72" width="19" height="12" rx="2" fill="#555269"/>
+      <path d="M120 74H135V81H120Z" fill="#9ad4d9" stroke="none"/>
+      <rect x="117" y="89" width="14" height="9" rx="4" fill="#8dbf98"/>
+      <path d="M124 97V101"/>
+    </g>
+    <use href="#cv-plant" transform="translate(149 94) scale(.76)"/>
+    <use href="#cv-window" x="28" y="117"/>
+    <use href="#cv-lamp" x="69" y="112"/>
+    <use href="#cv-lamp" x="111" y="112"/>
+    <g stroke="#934e4c" stroke-width="1.4" stroke-linejoin="round">
+      <rect x="26" y="136" width="49" height="17" rx="2" fill="#98cab0"/>
+      <path d="M42 137V153M60 137V153M26 143H74M28 135H74" stroke-width="1.7"/>
+      <path d="M32 135V131Q33 127 37 131" fill="none" stroke-width="2"/>
+      <rect x="52" y="115" width="13" height="12" rx="1" fill="#fff2c6"/>
+      <path d="M55 135H70L72 128H53Z" fill="#ee6a4e"/>
+      <path d="M59 126H66" stroke-width="2.5"/>
+      <rect x="93" y="133" width="36" height="15" rx="5" fill="#63bcb6"/>
+      <rect x="88" y="140" width="46" height="11" rx="5" fill="#8cd7c8"/>
+      <rect x="96" y="135" width="10" height="9" rx="2" fill="#fff7df" transform="rotate(12 101 139)"/>
+      <rect x="116" y="135" width="11" height="9" rx="2" fill="#ffd569" transform="rotate(-9 121 139)"/>
+      <path d="M94 151V154M128 151V154" stroke-width="2"/>
+      <rect x="132" y="117" width="16" height="14" fill="#fffbea"/>
+      <path d="M134 129L139 121L146 129Z" fill="#8cc56a" stroke="none"/>
+      <circle cx="144" cy="121" r="2" fill="#ffad40" stroke="none"/>
+    </g>
+    <use href="#cv-plant" transform="translate(145 146) scale(.93)"/>
+    <use href="#cv-window" x="34" y="170"/>
+    <use href="#cv-window" x="78" y="170"/>
+    <use href="#cv-lamp" x="67" y="165"/>
+    <g stroke="#9c5548" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M30 199H103V209H30Z" fill="#bf6451"/>
+      <path d="M27 193H107V200H27Z" fill="#ff9876"/>
+      <path d="M29 165H106L111 176H24Z" fill="#f46663"/>
+      <path d="M36 166L32 175M52 166L50 175M67 166V175M82 166L84 175M97 166L101 175" stroke="#fff4da" stroke-width="8"/>
+      <path d="M125 210V175H148V210Z" fill="#629484"/>
+      <path d="M129 179H144V196H129Z" fill="#c5f0dd"/>
+      <circle cx="144" cy="201" r="1.6" fill="#ffda73"/>
+      <circle cx="68" cy="185" r="7.2" fill="#ffe0ba"/>
+      <path d="M60 184Q59 175 68 175Q78 176 75 185L70 181L68 184L64 182Z" fill="#6e423c"/>
+      <path d="M60 193Q67 188 76 193Z" fill="#f28e78"/>
+      <path d="M66 186H66.2M71 186H71.2" stroke-linecap="round"/>
+      <path d="M83 192V184H98V192Z" fill="#c0d1bc"/>
+      <path d="M42 192H54L52 185H44Z" fill="#ffd570"/>
+      <path d="M118 221H155L160 225H112Z" fill="#e99877"/>
+    </g>
+    <use href="#cv-plant" transform="translate(13 210) scale(1.5)"/>
+    <use href="#cv-plant" transform="translate(168 208) scale(1.58)"/>
+    <use href="#cv-plant" transform="translate(38 213) scale(.84)"/>
+    <path d="M0 226Q10 218 21 226Q35 220 50 233L61 240H0ZM180 221Q168 216 157 226Q145 224 135 240H180Z" fill="#79b875"/>
+    <path d="M73 227H104M91 235H124" stroke="#fff5cf" stroke-width="5" stroke-linecap="round"/>
+  </symbol>
+</svg>

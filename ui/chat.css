@@ -1,0 +1,186 @@
+/* 多闪浅色皮肤。保存后点「设置 → 重载样式」。在这里改主题色。 */
+.imContainer.componentsEntrywrapper {
+    --accent: #13af78;
+    --list: #ededf0;
+    --paper: #fafafa;
+    --bubble: #ededee;
+    --mine: #95ec69;
+    --color-TextPrimary: #191919 !important;
+    --color-TextPrimaryLight: #191919 !important;
+    --color-TextSecondary: #505257 !important;
+    --color-TextTertiary: #7d8188 !important;
+    --color-TextTertiary2: #757981 !important;
+    --color-TextQuaternary: #8b8e94 !important;
+    --color-TextQuaternary2: #8b8e94 !important;
+    --color-text-t0: #151515 !important;
+    --color-text-t1: #191919 !important;
+    --color-text-t2: #53565c !important;
+    --color-text-t3: #767981 !important;
+    --color-text-t4: #91949c !important;
+    --color-text-t5: #979aa0 !important;
+    --color-text-t3-im: #8c8e95 !important;
+    --color-BGInput: #e5e6e8 !important;
+    --color-BGInput4: #f4f5f6 !important;
+    --color-BGInput5: #eaebec !important;
+    --color-BGIMBubble: var(--bubble) !important;
+    --color-BGIMReplyQuote: #e5e5e6 !important;
+    --color-BGSecondary3: #fff !important;
+    --color-BGSecondaryWeb: var(--paper) !important;
+    --color-BGPanelTint: #fff !important;
+    --color-LinePrimary: #dedfe2 !important;
+    --color-LineCardStroke: #e3e4e6 !important;
+    --color-TabHover: #ededee !important;
+    --ConversationSelectedBg: var(--accent) !important;
+    --ConversationDescColor: #83858c !important;
+    --ConversationSplitLineColor: #e3e3e5 !important;
+    --ConversationStickOnTopBg: #e5e5e7 !important;
+    --DialogModalBg: #fff !important;
+    --DialogModalBg2: #fff !important;
+    --DialogModalBg3: #f7f7f8 !important;
+    --BgInputSolid: #f4f5f6 !important;
+    --im-fill-hover: #0000000b !important;
+    --semi-color-text-0: #18191b !important;
+    --semi-color-text-1: #38393d !important;
+    --semi-color-text-2: #74767a !important;
+    --semi-color-text-3: #94969c !important;
+    color-scheme: light;
+    font-family: "Microsoft YaHei UI","Microsoft YaHei",sans-serif !important;
+    color: var(--color-TextPrimary) !important;
+    background: var(--paper) !important;
+}
+.imContainer .componentsLeftPanelwrapper {
+    background:var(--list);
+    border-right: 1px solid #dfdfe1;
+}
+.imContainer .LeftPanelHeaderheader {
+    background: #e7e7e9;
+    border-bottom:1px solid #dedee0;
+}
+.imContainer .LeftPanelHeaderheader .semi-input-wrapper {
+    border-radius: 7px;
+    color:#777;
+    background:#fafafa !important;
+}
+.imContainer .LeftPanelHeaderheader input::placeholder { color:#93969d !important }
+.imContainer .GroupMangerCreateGroupcreate svg path { fill: #46484b }
+.imContainer .conversationConversationItemwrapper:hover {background-color:#e0e0e3}
+.imContainer .conversationConversationItemwrapper.conversationConversationItemcurConversation {
+    background:var(--accent) !important;
+    --color-TextPrimary:#fff !important;
+    --ConversationDescColor:#effff7 !important;
+    --ConversationSplitLineColor:transparent !important;
+    --color-TextQuaternary2:#edfff7 !important;
+    color:white;
+}
+.imContainer .conversationConversationItemcurConversation :is(.ConversationItemTagNextToTitletimeStr,.ConversationItemDescwrapper,.conversationConversationItemtitle) {
+    color:#fff !important;
+}
+.imContainer .conversationConversationItemtitle { font-size:15px; font-weight:400 }
+.imContainer .conversationConversationItemrowArea1 { margin-right: 11px }
+.imContainer .conversationConversationItemrowArea1 :is(img,.semi-avatar,.commonIMAvataravatarContainer) {
+    width:42px !important; height:42px !important;
+}
+.imContainer :is(.commonConversationIconnoDrag, .semi-avatar, .semi-avatar img, .commonIMAvataravatarContainer, .commonIMAvataravatarContainer img) {
+    border-radius:7px !important;
+}
+.imContainer .componentsRightPanelwrapper { background:var(--paper) }
+.imContainer .RightPanelHeadertitle {font-size:16px;line-height:21px}
+.imContainer .componentsRightPanelgroupTabs .semi-tabs-bar {
+    border-bottom:1px solid #e4e4e6 !important;
+}
+.imContainer .componentsRightPanelgroupTabs .semi-tabs-tab-button.semi-tabs-tab-active {
+    background-color:#e0f4ea !important;
+    color:#008756 !important;
+}
+.imContainer .MessageItemTextcontainer:not(.MessageItemTexthasCustomBubble) .MessageItemTextbubbleContent:not(.MessageItemTextlargeEmojiBubble) {
+    border-radius:7px;
+    color:#191919;
+    font-size:15px;
+    line-height:1.55;
+}
+.imContainer .MessageItemTextisFromMe:not(.MessageItemTexthasCustomBubble) .MessageItemTextbubbleContent:not(.MessageItemTextlargeEmojiBubble) {
+    background-color:var(--mine) !important;
+}
+.imContainer .componentsRightPanelinputArea {
+    border:1px solid #d9dadd;
+    border-radius:10px;
+    margin:8px 10px 10px;
+    padding:10px 0 0;
+    --color-BGInput:transparent !important;
+    background:#fff;
+}
+.imContainer .componentsRightPanelinputArea:focus-within {border-color:#a6caba}
+.imContainer .messageEditorimChatEditorContainer { min-height:clamp(58px,12vh,130px) }
+.imContainer .messageEditorinputArea {color:#191919;caret-color:#131313}
+.imContainer .RightPanelEmptywrapper { margin:0; }
+.imContainer .RightPanelEmptywrapper path {fill:#e3e4e6}
+
+/* 表情面板可能挂在聊天容器外，单独覆盖它的深色变量。 */
+:is(.componentsemojiim-saas-modal, .emojiEmojisModalTabtabs,
+    .emojiEmojiItememojiPopover, .emojiAssociateEmojiassociateEmojiList,
+    .semi-popover-content:has(.emojiEmojisModalTabtabs)) {
+    color-scheme: light;
+    --color-BGSecondary: #fff !important;
+    --color-BGSecondary3: #fff !important;
+    --color-BGInput: #f4f5f6 !important;
+    --color-BGInput2: #f4f5f6 !important;
+    --color-BGInput4: #e0f4ea !important;
+    --color-TextPrimary: #191919 !important;
+    --color-TextSecondary: #505257 !important;
+    --color-TextTertiary: #656970 !important;
+    --color-LinePrimary: #e3e4e6 !important;
+    --EmojiItemHoverBg: #ebeff0 !important;
+    color: #191919 !important;
+}
+.componentsemojiim-saas-modal .semi-modal-content,
+.semi-popover-content:has(.emojiEmojisModalTabtabs),
+.emojiEmojiItememojiPopover,
+.emojiAssociateEmojiassociateEmojiList {
+    background: #fff !important;
+    border-color: #e3e4e6 !important;
+    color: #191919 !important;
+}
+.emojiEmojisModalTabtabs.emojiEmojisModalTabisDark,
+.emojiEmojisModalTabtabs {
+    background: #f4f5f6 !important;
+    border-top: 1px solid #e3e4e6;
+}
+.emojiEmojisModalTabtabs .emojiEmojisModalTabsubTab {
+    color: #505257 !important;
+}
+.emojiEmojisModalTabtabs .emojiEmojisModalTabsubTab:hover {
+    background: #e8eaec !important;
+}
+.emojiEmojisModalTabtabs .emojiEmojisModalTabsubTab:is(.emojiEmojisModalTabactiveDark, .emojiEmojisModalTabactiveLight) {
+    background: #d9f2e5 !important;
+    color: #007b50 !important;
+}
+:is(.emojiSmallEmojismallEmojiItem, .emojiEmojiItememojiItem)::before {
+    --EmojiItemHoverBg: #ebeff0 !important;
+}
+.emojiSmallEmojismallEmojiTitle { color: #505257 !important; }
+.emojiSmallEmojismallEmojiPopoverItemDesc,
+.emojiEmojiItememojiItemDesc,
+.emojiCustomEmojiempty { color: #656970 !important; }
+.emojiEmojiItememojiPopoverBtn { color: #191919 !important; }
+
+/* 群聊的已读名单可能挂载在聊天容器外。 */
+.semi-popover-content:has(.ContentBottomHasReadpopWrapper),
+.ContentBottomHasReadpopoverContent,
+.ContentBottomHasReadpopWrapper {
+    color-scheme: light;
+    background: #fff !important;
+    border-color: #e3e4e6 !important;
+    color: #191919 !important;
+}
+.ContentBottomHasReadpopWrapper .ContentBottomHasReadtopReadNumTip,
+.ContentBottomHasReadpopUserWrapper .ContentBottomHasReadpopUserName {
+    color: #191919 !important;
+}
+.ContentBottomHasReadscrollWrapper {
+    scrollbar-color: #c6c9ce transparent !important;
+    scrollbar-width: thin;
+}
+.ContentBottomHasReadscrollWrapper .ContentBottomHasReadpopBottomTip {
+    color: #656970 !important;
+}

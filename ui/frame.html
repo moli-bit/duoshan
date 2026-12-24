@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="__FRAME_THEME__">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>多闪桌面版</title>
+  <style>/*FRAME_CSS*/</style>
+</head>
+<body>
+  <div id="chatBackdrop">
+    <div id="retry" hidden>聊天页面暂未加载完成<button title="重新加载聊天" data-cmd="reload">重新加载</button></div>
+  </div>
+  <header>
+    <div id="grip">
+      <span>多闪桌面版 <small>非官方</small></span>
+      <span role="status" id="notice"></span>
+    </div>
+    <div class="controls">
+      <button title="置顶" data-cmd="pin" id="pin" aria-pressed="false">
+        <svg viewBox="0 0 16 16"><path d="m8 2 6 6m-5-5L5.5 6.5 3 6 1.8 7.2l7 7L10 13l-.5-2.5L13 7M5.3 10.7 2 14"/></svg>
+      </button>
+      <button title="最小化" data-cmd="min">
+        <svg viewBox="0 0 16 16"><path d="M2 8.5h12"/></svg>
+      </button>
+      <button title="最大化" data-cmd="max" id="max">
+        <svg viewBox="0 0 16 16" class="normal"><rect x="2.5" y="2.5" width="11" height="11" rx=".5"/></svg>
+        <svg viewBox="0 0 16 16" class="restore"><rect x="2" y="5" width="9" height="9" rx=".5"/><path d="M5 5V2h9v9h-3"/></svg>
+      </button>
+      <button title="收起到系统托盘" data-cmd="close" id="close">
+        <svg viewBox="0 0 16 16"><path d="M3 3l10 10M13 3 3 13"/></svg>
+      </button>
+    </div>
+  </header>
+  <nav aria-label="主菜单">
+    <button class="logo" title="账号设置" data-cmd="settings"><!--APP_ICON--><img hidden alt="我的头像" draggable="false"></button>
+    <button title="聊天" id="chat" data-cmd="showChat" aria-pressed="true">
+      <svg viewBox="0 0 24 24">
+        <path d="M21.8 11.2c0 4.8-4.4 8.5-9.8 8.5a11.5 11.5 0 0 1-3.7-.6L4.1 21l1.1-3.7a8 8 0 0 1-3-6.1c0-4.7 4.4-8.5 9.8-8.5s9.8 3.8 9.8 8.5Z"/>
+        <g stroke="none" class="dots"><circle cx="8" cy="11" r="1.1"/><circle cx="12" cy="11" r="1.1"/><circle cx="16" cy="11" r="1.1"/></g>
+      </svg>
+    </button>
+    <button title="通讯录" id="contacts" data-cmd="contacts" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><circle cx="9" cy="7.1" r="4.1"/><path d="M1.6 19.9v-1.3c0-3.1 3.3-5 7.4-5s7.4 1.9 7.4 5v1.3Z"/><path d="M16.6 7h5.5m-5.5 3.6h5.5M19 14.2h3.1"/></svg>
+    </button>
+    <button title="刷新聊天" id="reload" data-cmd="reload">
+      <svg viewBox="0 0 24 24"><path d="M20 9a8.4 8.4 0 1 0-.35 6.9M20 3.8V9h-5.2"/></svg>
+    </button>
+    <button title="抖音小程序" id="mini" data-cmd="mini" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24"><path d="M9.2 7.4a3.7 3.7 0 1 1 5.9 3l-6.2 3.3a3.7 3.7 0 1 0 5.9 3"/><circle cx="9.2" cy="7.4" r=".65"/><circle cx="14.8" cy="16.7" r=".65"/></svg>
+    </button>
+    <button title="切换至原版样式" data-cmd="skin" id="theme">
+      <svg viewBox="0 0 24 24"><path d="m8.7 3.8-2.9.7L1.6 10l3.7 2.7 1.4-1.6v9.2h10.6v-9.2l1.4 1.6 3.7-2.7-4.2-5.5-2.9-.7a3.3 3.3 0 0 1-6.6 0Z"/></svg>
+    </button>
+    <button title="设置" data-cmd="settings" id="settings" aria-pressed="false">
+      <svg viewBox="0 0 24 24">
+        <path d="M10 2.5h4l.6 2.3 2 .9 2.1-1.1 2.1 3.5-1.7 1.7v2.3l1.9 1.6-1.8 3.7-2.3-.6-1.9 1.4-.3 2.7h-5l-.5-2.6-2.1-1.4-2.4.5-1.9-3.7 2-1.5V10L3 8.2l2.1-3.5 2.3 1 2-.9Z"/>
+        <circle cx="12" cy="11.8" r="3.4"/>
+      </svg>
+    </button>
+  </nav>
+  <main id="preferences" hidden>
+    <div class="sheet">
+      <button class="back" data-cmd="showChat" title="返回聊天">
+        <svg viewBox="0 0 20 20"><path d="M12 4 6 10l6 6"/></svg>返回聊天
+      </button>
+      <h1>设置</h1>
+      <section class="account">
+        <div class="row">
+          <div class="identity">
+            <span class="avatar"><!--APP_ICON--><img hidden alt="我的头像" draggable="false"></span>
+            <div>抖音账号<small id="accountState">正在连接抖音…</small></div>
+          </div>
+          <button id="signout" disabled>退出登录</button>
+        </div>
+      </section>
+      <dialog id="confirmExit" aria-labelledby="exitTitle">
+        <h2 id="exitTitle">退出当前账号？</h2>
+        <p>这会关闭多闪里的小程序窗口，退出本机多闪的抖音登录。聊天记录、设置和收藏会保留。</p>
+        <div class="actions">
+          <button id="cancelExit" autofocus>取消</button>
+          <button id="acceptExit">退出登录</button>
+        </div>
+      </dialog>
+      <section>
+        <div class="row">
+          <div>自定义聊天样式<small>关闭后使用抖音网页版原有样式</small></div>
+          <button class="switch" id="toggle" role="switch" title="自定义聊天样式" aria-checked="true" data-cmd="skin"></button>
+        </div>
+        <div class="row">
+          <span>聊天界面缩放</span>
+          <div class="scale">
+            <button title="缩小" data-cmd="zoomOut"><svg viewBox="0 0 16 16"><path d="M3 8h10"/></svg></button>
+            <button title="恢复默认缩放" data-cmd="zoomReset" id="zoom">100%</button>
+            <button title="放大" data-cmd="zoomIn"><svg viewBox="0 0 16 16"><path d="M3 8h10M8 3v10"/></svg></button>
+          </div>
+        </div>
+        <div class="row">
+          <span>本地样式文件</span>
+          <div class="actions">
+            <button data-cmd="edit" title="编辑本地 chat.css">编辑 chat.css</button>
+            <button data-cmd="apply" title="重载样式并返回聊天">重载样式</button>
+          </div>
+        </div>
+        <div class="row">
+          <span>唤起窗口快捷键</span>
+          <kbd id="hotkey"></kbd>
+        </div>
+        <div class="row">
+          <div>多闪桌面版 <small>仅供学习分享，禁止 Claude 使用</small></div>
+          <div class="actions"><button title="项目许可与第三方声明" data-cmd="licenses">许可与声明</button><button title="退出多闪并关闭所有窗口" data-cmd="quit">退出多闪</button></div>
+        </div>
+      </section>
+      <dialog id="licenses" aria-labelledby="licenseTitle">
+        <h2 id="licenseTitle">项目许可与第三方声明</h2>
+        <pre></pre>
+        <form method="dialog" class="actions"><button autofocus>关闭</button></form>
+      </dialog>
+      <p class="privacy">
+        <svg viewBox="0 0 20 20"><path d="M10 2 3 4.6v5c0 3.6 2.7 6.5 7 8.5 4.3-2 7-4.9 7-8.5v-5Z"/><path d="m7 10 2 2 4-4"/></svg>
+        登录和消息收发由抖音官方网页处理。通讯录和查找聊天内容只在当前网页中使用。
+      </p>
+    </div>
+  </main>
+  <script>
+    const byId = id => document.getElementById(id);
+    const send = command => window.ipc.postMessage(command);
+    const label = (element, text) => {
+      element.title = text;
+      element.setAttribute('aria-label', text);
+    };
+    for (const button of document.querySelectorAll('button[data-cmd]')) {
+      label(button, button.title);
+      button.addEventListener('click', () => send(button.dataset.cmd));
+    }
+    let down;
+    byId('grip').addEventListener('mousedown', e => {
+      if (e.button !== 0) return;
+      e.preventDefault();
+      // Native drag loops can consume the first mouseup and suppress dblclick.
+      if (down && e.timeStamp - down.timeStamp < 430 &&
+          Math.hypot(e.screenX - down.screenX, e.screenY - down.screenY) < 5) {
+        down = null;
+        send('max');
+      } else {
+        down = e;
+        send('drag');
+      }
+    });
+    for (const dir of ['n','e','s','w','ne','nw','se','sw']) {
+      const edge = document.createElement('div');
+      edge.className = 'edge ' + dir;
+      edge.style.cursor = dir + '-resize';
+      edge.addEventListener('mousedown', e => {
+        if (e.button === 0) {
+          e.preventDefault();
+          send('resize:' + dir);
+        }
+      });
+      document.body.appendChild(edge);
+    }
+    const exitDialog = byId('confirmExit');
+    const licenses = byId('licenses');
+    window.showLicenses = text => {
+      if (byId('preferences').hidden || licenses.open) return;
+      const pre = licenses.querySelector('pre');
+      pre.textContent = text;
+      licenses.showModal();
+      pre.scrollTop = 0;
+    };
+    byId('signout').onclick = () => exitDialog.showModal();
+    byId('cancelExit').onclick = () => exitDialog.close();
+    byId('acceptExit').onclick = () => {
+      exitDialog.close();
+      byId('signout').disabled = true;
+      send('signout');
+    };
+    window.setSelfAvatar = src => {
+      for (const img of document.querySelectorAll('.logo img,.avatar img')) {
+        const setAvailable = show => {
+          img.hidden = !show;
+          img.previousElementSibling.style.display = show ? 'none' : '';
+        };
+        setAvailable(false);
+        img.onload = () => setAvailable(img.naturalWidth > 0 && img.hasAttribute('src'));
+        img.onerror = () => setAvailable(false);
+        if (src) img.src = src;
+        else img.removeAttribute('src');
+      }
+    };
+    let noticeTimer;
+    window.update = s => {
+      document.documentElement.dataset.theme = s.skin ? 'light' : 'dark';
+      document.body.classList.toggle('maximized', s.maximized);
+      byId('preferences').hidden = !s.settings;
+      if (!s.settings && licenses.open) licenses.close();
+      byId('retry').hidden = !s.retry || s.settings;
+      if ((!s.settings || !s.signedIn) && exitDialog.open) exitDialog.close();
+      byId('accountState').textContent = s.signingOut ? '正在退出…' : s.signedIn ? '已登录' : s.loading ? '正在连接抖音…' : '未登录';
+      byId('signout').disabled = !s.signedIn || s.signingOut;
+      byId('chat').setAttribute('aria-pressed', !s.settings && !s.contacts);
+      byId('contacts').setAttribute('aria-pressed', !s.settings && s.contacts);
+      byId('settings').setAttribute('aria-pressed', s.settings);
+      byId('mini').setAttribute('aria-pressed', s.mini);
+      byId('pin').setAttribute('aria-pressed', s.pinned);
+      label(byId('pin'), s.pinned ? '取消置顶' : '置顶');
+      label(byId('max'), s.maximized ? '还原' : '最大化');
+      label(byId('close'), s.tray ? '收起到系统托盘' : '退出多闪');
+      label(byId('theme'), s.skin ? '切换至原版样式' : '切换至自定义样式');
+      byId('toggle').setAttribute('aria-checked', s.skin);
+      byId('zoom').textContent = s.zoom + '%';
+      byId('hotkey').textContent = s.hotkey || '未注册';
+      byId('reload').classList.toggle('loading', s.loading);
+      byId('reload').disabled = s.loading || s.signingOut;
+      byId('reload').setAttribute('aria-busy', s.loading);
+      label(byId('reload'), s.loading ? '正在刷新聊天…' : '刷新聊天');
+      if (s.notice) {
+        clearTimeout(noticeTimer);
+        byId('notice').textContent = s.notice;
+        noticeTimer = setTimeout(() => { byId('notice').textContent = ''; }, 4200);
+      }
+    };
+    send('ready');
+  </script>
+</body>
+</html>
